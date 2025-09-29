@@ -1,0 +1,34 @@
+<app-header />
+<main class="dashboard-container d-flex flex-column gap-3">
+    <h2 class="dashboard-container__title text-lg-center mb-5 mt-2">Dashboard FORD</h2>
+    <div class="dashboard-container__card-box d-flex justify-content-around">
+        <div class="dashboard-containr__select-box">
+            <h4>Veículos</h4>
+            <select (change)="getSelectVehicle($event)">
+                <option disabled selected></option>
+                <option value="0">Ranger</option>
+                <option value="1">Mustang</option>
+                <option value="2">Territory</option>
+                <option value="3">Bronco Sport</option>
+            </select>
+        </div>
+        <div class="dashboard-container__box">
+            <h4>Total de Vendas</h4>
+            <p>{{ this.vehicle.volumetotal }}</p>
+            <small>Unid.</small>
+        </div>
+        <div class="dashboard-container__box">
+            <h4>Conectados</h4>
+            <p>{{ this.vehicle.connected }}</p>
+            <small>Unid.</small>
+        </div>
+        <div class="dashboard-container__box">
+            <h4>Update Software</h4>
+            <p>{{ this.vehicle.softwareUpdates }}</p>
+            <small>Unid.</small>
+        </div>
+    </div>
+    <div class="image-container d-flex justify-content-center">
+        <img src="#" alt="imagem de carro">
+    </div>
+</main>
